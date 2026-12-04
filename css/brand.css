@@ -1,0 +1,44 @@
+/* Gold Athletics brand styles, shared by every Ask Marketing app.
+   Colors and fonts follow the GA Canva Brand Kit: black, white, gold #C0B02D; Anton titles, DM Sans text. */
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700;800&display=swap');
+
+:root {
+  --ga-black: #000000;
+  --ga-white: #FFFFFF;
+  --ga-gold: #C0B02D;
+  --ga-gold-2: #C4B278;
+  --ga-gray: #B7B7B7;
+  --ga-ink: #111111;
+  --ga-muted: #5F5D57;
+  --ga-paper: #F4F3EE;
+  --ga-rule: #DEDCD4;
+  --ga-font-title: 'Anton', Impact, sans-serif;
+  --ga-font-body: 'DM Sans', system-ui, sans-serif;
+  --ga-radius: 12px;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: var(--ga-font-body); color: var(--ga-ink); background: var(--ga-paper); }
+a { color: #7D7212; }
+a:hover { color: var(--ga-black); }
+.ga-title { font-family: var(--ga-font-title); font-weight: 400; letter-spacing: .01em; line-height: 1; text-transform: uppercase; }
+
+/* Buttons: real <a> or <button>, 44px minimum touch target */
+.ga-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 12px 20px;
+  border-radius: 10px; font: inherit; font-weight: 800; text-decoration: none; border: 2px solid transparent; cursor: pointer; }
+.ga-btn--gold { background: var(--ga-gold); color: var(--ga-black); }
+.ga-btn--white { background: var(--ga-white); color: var(--ga-black); }
+.ga-btn--ghost { background: transparent; color: var(--ga-white); border-color: var(--ga-white); }
+.ga-btn:focus-visible { outline: 3px solid var(--ga-gold); outline-offset: 2px; }
+
+.ga-card { background: var(--ga-white); border: 1px solid var(--ga-rule); border-radius: var(--ga-radius); padding: 24px; }
+
+/* Status chips: pair with @ga-ask-marketing/core/status tones */
+.ga-chip { display: inline-block; padding: 5px 10px; border-radius: 20px; font-size: 13px; font-weight: 700; white-space: nowrap; }
+.ga-chip--neutral { background: #EEECE6; color: #3D3B36; }
+.ga-chip--info    { background: #E8EEF6; color: #1F4E7A; }
+.ga-chip--gold    { background: #F6F3E2; color: #6B6210; }
+.ga-chip--alert   { background: #FBEAE5; color: #8A2E1A; }
+.ga-chip--success { background: #E7F2E4; color: #2D5E22; }
+
+.ga-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

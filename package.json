@@ -1,0 +1,15 @@
+{
+  "name": "@ga-ask-marketing/core",
+  "version": "0.1.0",
+  "description": "Shared pieces for the Gold Athletics Ask Marketing apps: brand styles, sign-in check, request statuses, app-to-app API client.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "private": false,
+  "exports": {
+    "./auth": "./src/auth.js",
+    "./status": "./src/status.js",
+    "./api": "./src/api.js",
+    "./brand.css": "./css/brand.css"
+  },
+  "files": ["src", "css"]
+}
