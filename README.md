@@ -15,7 +15,7 @@ Never commit keys, rep data or client data here.
 ## Using it in an app
 
 ```json
-"dependencies": { "@ga-ask-marketing/core": "github:ga-ask-marketing/ga-core#v0.1.0" }
+"dependencies": { "@ga-ask-marketing/core": "github:ga-ask-marketing/ga-core#<commit or tag>" }
 ```
 
-Pin a tag so one app's update never changes another app by surprise.
+Pin a commit (or a tag) so one app's update never changes another app by surprise.
