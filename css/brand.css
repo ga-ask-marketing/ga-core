@@ -30,15 +30,16 @@ a:hover { color: var(--ga-black); }
 .ga-btn--white { background: var(--ga-white); color: var(--ga-black); }
 .ga-btn--ghost { background: transparent; color: var(--ga-white); border-color: var(--ga-white); }
 .ga-btn { transition: background-color .15s ease, color .15s ease, border-color .15s ease; }
-/* Hover pattern: solid buttons flip to an outline in their own colour; the outline button turns gold.
-   Text never goes black-on-dark or disappears. */
+/* Hover pattern: a solid button flips to the opposite fill, an outline button turns gold.
+   Light pages (default): gold -> black with gold text; white -> black outline.
+   Dark areas (add class ga-on-dark to the container, e.g. the hub hero): solid buttons flip to an outline in their own colour. */
 .ga-btn--gold  { border-color: var(--ga-gold); }
 .ga-btn--white { border-color: var(--ga-white); }
-.ga-btn--gold:hover  { background: transparent; color: var(--ga-gold);  border-color: var(--ga-gold); }
-.ga-btn--white:hover { background: transparent; color: var(--ga-white); border-color: var(--ga-white); }
-.ga-btn--ghost:hover { background: transparent; color: var(--ga-gold);  border-color: var(--ga-gold); }
-/* On light pages a white outline would vanish: there the white button flips to a black outline. */
-.ga-on-light .ga-btn--white:hover { color: var(--ga-black); border-color: var(--ga-black); }
+.ga-btn--gold:hover  { background: var(--ga-black); color: var(--ga-gold); border-color: var(--ga-black); }
+.ga-btn--white:hover { background: transparent; color: var(--ga-black); border-color: var(--ga-black); }
+.ga-btn--ghost:hover { background: transparent; color: var(--ga-gold); border-color: var(--ga-gold); }
+.ga-on-dark .ga-btn--gold:hover  { background: transparent; color: var(--ga-gold);  border-color: var(--ga-gold); }
+.ga-on-dark .ga-btn--white:hover { background: transparent; color: var(--ga-white); border-color: var(--ga-white); }
 .ga-btn:focus-visible { outline: 3px solid var(--ga-gold); outline-offset: 2px; }
 
 .ga-card { background: var(--ga-white); border: 1px solid var(--ga-rule); border-radius: var(--ga-radius); padding: 24px; }
