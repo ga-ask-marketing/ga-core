@@ -29,17 +29,15 @@ a:hover { color: var(--ga-black); }
 .ga-btn--gold { background: var(--ga-gold); color: var(--ga-black); }
 .ga-btn--white { background: var(--ga-white); color: var(--ga-black); }
 .ga-btn--ghost { background: transparent; color: var(--ga-white); border-color: var(--ga-white); }
-.ga-btn { transition: background-color .15s ease, color .15s ease, border-color .15s ease; }
-/* Hover pattern: a solid button flips to the opposite fill, an outline button turns gold.
-   Light pages (default): gold -> black with gold text; white -> black outline.
-   Dark areas (add class ga-on-dark to the container, e.g. the hub hero): solid buttons flip to an outline in their own colour. */
+/* Hover pattern: every button keeps its own identity so no two look alike on hover.
+   Gold: brighter gold and a small lift. White: stays white and gains a gold rim. Outline (ghost): turns gold.
+   Text stays black on gold/white and never goes dark on a dark background. */
 .ga-btn--gold  { border-color: var(--ga-gold); }
 .ga-btn--white { border-color: var(--ga-white); }
-.ga-btn--gold:hover  { background: var(--ga-black); color: var(--ga-gold); border-color: var(--ga-black); }
-.ga-btn--white:hover { background: transparent; color: var(--ga-black); border-color: var(--ga-black); }
+.ga-btn--gold:hover  { background: #D6C641; color: var(--ga-black); border-color: #D6C641; transform: translateY(-1px); box-shadow: 0 6px 16px -6px rgba(192,176,45,.7); }
+.ga-btn--white:hover { background: var(--ga-white); color: var(--ga-black); border-color: var(--ga-gold); transform: translateY(-1px); box-shadow: 0 6px 16px -6px rgba(0,0,0,.35); }
 .ga-btn--ghost:hover { background: transparent; color: var(--ga-gold); border-color: var(--ga-gold); }
-.ga-on-dark .ga-btn--gold:hover  { background: transparent; color: var(--ga-gold);  border-color: var(--ga-gold); }
-.ga-on-dark .ga-btn--white:hover { background: transparent; color: var(--ga-white); border-color: var(--ga-white); }
+.ga-btn { transition: background-color .15s ease, color .15s ease, border-color .15s ease, transform .15s ease, box-shadow .15s ease; }
 .ga-btn:focus-visible { outline: 3px solid var(--ga-gold); outline-offset: 2px; }
 
 .ga-card { background: var(--ga-white); border: 1px solid var(--ga-rule); border-radius: var(--ga-radius); padding: 24px; }
